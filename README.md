@@ -85,7 +85,7 @@ Minseo Park and Jangmin Oh, Leveraging Concurrent Purchase History for Enhanced 
 
 # Articles
 
-오장민, 멀티모달, 콘텐츠 생성, 개볼 플랫폼... AI 기술의 전 계층 수직적 통합, 동아 비지니스 리뷰 (DBR), 2025, 6월 Issue 2,[링크](https://dbr.donga.com/article/view/1901/article_no/11716/ac/magazine)
+오장민, 멀티모달, 콘텐츠 생성, 개발 플랫폼... AI 기술의 전 계층 수직적 통합, 동아 비지니스 리뷰 (DBR), 2025, 6월 Issue 2,[링크](https://dbr.donga.com/article/view/1901/article_no/11716/ac/magazine)
 
 오장민, 기업들, 구글 AI 단순 이용 넘어 피드백 제공해 윈윈 협력, 동아 비지니스 리뷰 (DBR), 2025, 6월 Issue 2, [링크](https://dbr.donga.com/article/view/1901/article_no/11717/ac/magazine)
 
