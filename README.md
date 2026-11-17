@@ -1,90 +1,101 @@
-# AIDEN Lab (<span style="color:Red">A</span>rtificial <span style="color:Red">I</span>ntelligence <span style="color:Red">D</span>evelopment and <span style="color:Red">EN</span>gineering Lab)
+# AIDEN Lab 홈페이지
 
-# Background
+성신여자대학교 AI융합학부 **AIDEN Lab** (Artificial Intelligence Development and ENgineering Lab) 홈페이지의 소스입니다.
 
-우리 연구실은 인공지능을 적용하여 현실 세계의 문제를 해결하는 어플리케이션 개발을 추구합니다. 특히 생성형 AI 모델의 다양한 응용을 연구하고 있습니다. 추천 시스템, 금융 공학, 언어 모델, 멀티 모달 모델의 개선과 응용에 초점을 맞추고 있습니다. Hugging Face 의 `transformers`, `diffusers` 위주의 AI 개발 방법론의 최신 변경사항을 반영한 실무 위주의 연구 개발을 지향합니다.
+- 사이트: <https://jangmino.github.io>
+- `main` 브랜치에 push하면 GitHub Pages가 Jekyll로 자동 빌드·배포합니다. 별도 빌드 작업은 필요 없습니다.
 
-# Members
+## 내용 수정하기
 
-- 지도교수
-  - 오장민: 교수
-- 학부연구생
-  - 김민지 (대학원)
-  - 김채린
-  - 김지연
-  - 나현주
-  - 장수민
-  - 우희원
-  - 신연주
-  - 이가연
+화면에 보이는 내용은 대부분 `_data/` 폴더의 YAML 파일에 있습니다. HTML을 건드리지 않고 이 파일들만 고치면 됩니다.
 
-- 졸업생
-  - 박민서 → 고려대학교 정보보호대학원 인공지능 연구실 석사과정
-  - 오지윤 → 서울대학교 대학원 경영학과 석사과정
-  - 양민지 → University of Toronto 석사과정
-  - 백채은 → 피아스페이스
-  - 이강현 → 성균관대학교 인공지능 대학원 석사과정
-  - 권나윤
-  - 홍수인
-  - 신우림
-  
-# 대학원생 모집
+| 바꾸고 싶은 것 | 고칠 파일 |
+| --- | --- |
+| 구성원 (대학원생 · 학부연구생 · 졸업생) | `_data/members.yml` |
+| 논문 · 학술대회 · 저서 · 기고 | `_data/publications.yml` |
+| 연구 과제 · 자문 · 대외 활동 · 홈 화면 "최근 소식" | `_data/projects.yml` |
+| 강의 (학기 · 과목 · 분반) | `_data/teaching.yml` |
+| 연구 분야 소개 · "How we work" | `_data/research.yml` |
+| 지도교수 소개 · 학력 · 경력 | `_data/professor.yml` |
+| 연락처 · 연구실 호수 · Google Scholar 등 링크 | `_config.yml` 의 `pi:` 항목 |
+| 상단 메뉴 | `_data/nav.yml` |
+| 버튼·제목 등 화면 문구 (한국어 / 영어) | `_data/i18n.yml` |
 
-대학원 진학에 관심 있는 학생들은 연락바랍니다. 학석사 연계 또는 석사 과정에 의향이 있는 학생은 기꺼이 성장시킬 의지가 있습니다.
+각 파일 맨 위에 작성 방법이 주석으로 적혀 있습니다. 목록은 모두 **최신 항목을 맨 위에** 둡니다.
 
-인재상: <span style="color:Red">학점 무관</span>하며 다음에 해당하면 자격이 있습니다.
-- 생성형 AI 모델을 응용하여 추천시스템과 금융공학을 연구하고자 하는 학생
-- 석사 과정 동안 SCIE 저널 게재를 목표로 삼고자 하는 학생
-- 최신 AI 개발 방법론을 익혀 취업 포트폴리오를 갖고자 하는 학생 
+예) 학부연구생 한 명 추가 — `_data/members.yml`
 
-# Recent Activities
-- 2026.07.01 ~, 서울경제진흥원 인공지능 기술사업화 지원사업 (주관 알고케어)
-- 2026.03.01 ~, 정보통신정책연구원 디지털플랫폼 정책 포럼 위원
-- 2026.02.01 ~, 공정거래위원회 자문
-- 2025.03.01 ~ 2025.12.31, 정보통신정책연구원 디지털플랫폼 정책 포럼 위원
-- 2024.12.01 ~ 2025.05.30, 산업 자문: 한패스 (50 M. Won)
-- 2024.03.01 ~ 2024.12.31, 정보통신정책연구원 디지털플랫폼 정책 포럼 위원
-- 2023.03.01 ~ 2023.12.31, 정보통신정책연구원 디지털플랫폼 정책 포럼 위원
-- 2023.01.01 ~ 2023.12.31, 산업 자문: 만나플래닛 (100 M. Won)
-- 2023.05.01 ~ 2023.08.31, 산업 용역: 캐처스 (20 M. Won)
-- 2022.01.01 ~ 2022.12.31, 산업 자문: 만나플래닛 (100 M. Won)
-- 2022.11.01 ~ 2022.12.31, 산업 자문: 솔디자인플랜 (15 M. Won)
-- 2021.09.01 ~ 2021.12.31, 산업 용역: 만나플래닛 (20 M. Won)
+```yaml
+undergraduate:
+  - name: 홍길동
+```
 
-# Recent publications (Journals)
+예) 논문 한 편 추가 — `_data/publications.yml`
 
-## 2024
+```yaml
+journals:
+  - year: 2026
+    authors: Gildong Hong and Jangmin Oh
+    title: 논문 제목
+    venue: 학술지 이름
+    detail: 1(2), pp. 3–4
+    doi: 10.0000/xxxxx
+    index: SCIE        # SCIE 또는 KCI
+    area: recsys       # 연구 분야와 연결 (선택): recsys | finance | language | multimodal
+    featured: true     # 홈 화면 "대표 논문"에 노출 (선택)
+```
 
-Jangmin Oh, Developing a Model for Extracting Actual Product Names from Order Item Descriptions Using Generative Language Models, *IEEE Access*. 2024, 12, pp. 122695-122701, [https://doi.org/10.1109/ACCESS.2024.3437197](https://doi.org/10.1109/ACCESS.2024.3437197) (SCIE)
+홈 화면의 숫자(SCIE 논문 수, 과제 수, 진학 졸업생 수)는 위 데이터에서 자동으로 계산됩니다.
 
-Minseo Park and Jangmin Oh, Enhancing E-Commerce Recommendation Systems with Multiple Item Purchase Data: A Bidirectional Encoder Representations from Transformers-Based Approach, *Applied Sciences*. 2024, 14(16):7255, [https://doi.org/10.3390/app14167255](https://doi.org/10.3390/app14167255) (SCIE)
+## 한국어 / 영어
 
-Jangmin Oh, Development of an Automatic Food Ordering App Using GPT-4 Labeling and Google Gemma-2B Fine-Tuning, *KIISE Transactions on Computing Practices*. 2024, 30(8), pp. 392-400, [https://doi.org/10.5626/KTCP.2024.30.8.392](https://doi.org/10.5626/KTCP.2024.30.8.392) (KCI)
+- 한국어 페이지는 `/`, `/research/` …, 영어 페이지는 `/en/`, `/en/research/` … 에 만들어집니다. 헤더의 `EN` / `KO` 버튼으로 같은 페이지의 다른 언어판으로 이동합니다.
+- 템플릿은 하나이고, 언어에 따라 읽는 값만 달라집니다.
+  - **내용**(멤버·논문·과제 등): 같은 데이터 파일에 `_en`으로 끝나는 항목을 덧붙입니다. 예) `title` → `title_en`, `name` → `name_en`. **영어 항목을 비워 두면 한국어가 그대로 나오므로**, 한국어만 먼저 올리고 영어는 나중에 채워도 됩니다.
+  - **화면 문구**(제목, 버튼, 안내문): `_data/i18n.yml` 의 `ko:` 와 `en:` 에 같은 구조로 들어 있습니다.
+  - **페이지 머리말**(큰 제목과 소개 문장): 한국어는 `research.html` 등, 영어는 `en/research.html` 등의 맨 위 설정 부분에 있습니다.
+- 한국어로 된 논문·기고는 영어 페이지에서도 원제목을 그대로 보여 주고, `title_en`을 적으면 그 아래에 번역 제목이 붙습니다.
 
-Che-eun Baek, Yesl Kwon, and Jangmin Oh, Predicting of the Number of Diners in School Cafeteria; Including COVID-19 Pandemic Period Data, *Journal of KIISE*. 2024, 51(7), pp. 634-642, [https://doi.org/5626/JOK.2024.51.7.634](https://doi.org/5626/JOK.2024.51.7.634) (KCI)
+예) 과제 한 건을 두 언어로
 
+```yaml
+projects:
+  - period: 2027.03 –
+    ongoing: true
+    title: 과제 이름
+    title_en: Project title
+    partner: 협력 기관
+    partner_en: Partner organization
+    type: 산업 자문
+    type_en: Industry advisory
+```
 
-## 2022
-Jangmin Oh, Short-Term Stock Price Prediction by Supervised Learning of Rapid Volume Decrease Patterns, *IEICE Transactions on Information and Systems*. 2022, E105.D(8), pp. 1431-1442, [https://doi.org/10.1587/transinf.2021edp7243](https://doi.org/10.1587/transinf.2021edp7243) (SCIE)
+## 폴더 구조
 
-Jangmin Oh, Development of a stock trading system based on a neural network using highly volatile stock price patterns. *PeerJ Computer Science*. 2022, 8:e915, [https://doi.org/10.7717/peerj-cs.915](https://doi.org/10.7717/peerj-cs.915) (SCIE)
+```
+_config.yml        사이트 설정, 지도교수 연락처
+_data/             내용 (YAML)
+_layouts/          페이지 뼈대
+_includes/         머리글 · 바닥글 · 논문 항목 · 모집 배너 · 아이콘
+_includes/pages/   각 페이지의 본문 (한국어 · 영어 공용)
+en/                영어 페이지 (머리말만 있고 본문은 _includes/pages/ 를 불러온다)
+assets/css/        스타일 (색상 등 디자인 값은 main.css 맨 위 "Tokens")
+assets/js/         테마 전환, 모바일 메뉴, 첫 화면 애니메이션
+assets/img/        사진, 파비콘, 링크 미리보기 이미지
+index.html         홈 (한국어)
+research.html · members.html · publications.html · teaching.html · professor.html
+```
 
+## 내 컴퓨터에서 미리 보기 (선택)
 
-# Recent publications (Conferences)
+Ruby가 설치되어 있다면:
 
-김관영, 오장민, 박찬덕, Hindsight Experience Replay 기반 강화학습을 이용한 Linear Quadratic Problem 해법에 대한 기초 연구, 제 39회 제어로봇시스템학회 학술대회. 2024
+```bash
+bundle install
+bundle exec jekyll serve
+# http://localhost:4000
+```
 
-황용석, 오장민, 신민호, 김의환, 박경서, 뉴스 검색 엔진을 통한 뉴스 소스 및 내용의 다양성 평가 - 다양성 지표와 임베딩 기반 콘텐츠 유사성 측정 방법, 한국방송학회 2024 봄철 정기학술대회. 2024, pp. 43-48
+## 주의
 
-Minseo Park and Jangmin Oh, Leveraging Concurrent Purchase History for Enhanced E-commerce Recommendations, 한국인공지능학회 2023 하계 및 추계 학술대회 논문집. 2023
-
-# Books
-이성엽 외, 생성형 AI와 법, 박영사, [ISBN: 9791130348193](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=349674523&start=slayer), 2024
-
-# Articles
-
-오장민, 멀티모달, 콘텐츠 생성, 개발 플랫폼... AI 기술의 전 계층 수직적 통합, 동아 비지니스 리뷰 (DBR), 2025, 6월 Issue 2,[링크](https://dbr.donga.com/article/view/1901/article_no/11716/ac/magazine)
-
-오장민, 기업들, 구글 AI 단순 이용 넘어 피드백 제공해 윈윈 협력, 동아 비지니스 리뷰 (DBR), 2025, 6월 Issue 2, [링크](https://dbr.donga.com/article/view/1901/article_no/11717/ac/magazine)
-
-오장민, 생성형 AI의 기술 진화 및 연구 동향: 언어 모델을 중심으로, 정보통신정책연구원 KISDI AI Outlook. 2023, 6월호, [링크](https://www.kisdi.re.kr/report/list.do?key=m2101113025377&arrMasterId=4333446)
+`references/` 폴더는 개인정보가 담긴 원본 자료 보관용이며 `.gitignore`로 제외되어 있습니다. 공개 저장소에 올리지 않습니다.

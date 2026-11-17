@@ -1,0 +1,58 @@
+# ─────────────────────────────────────────────────────────────
+#  강의
+#  · terms: 화면에 표시할 학기 목록 (최신순). 새 학기는 맨 위에 추가한다.
+#    label_en 은 영어 페이지용 (1학기 = Spring, 2학기 = Fall).
+#  · courses: 과목 목록. offered 에 개설 학기와 분반 수를 적는다.
+# ─────────────────────────────────────────────────────────────
+
+terms:
+  - id: "2026-1"
+    label: 2026년 1학기
+    label_en: Spring 2026
+  - id: "2025-2"
+    label: 2025년 2학기
+    label_en: Fall 2025
+  - id: "2025-1"
+    label: 2025년 1학기
+    label_en: Spring 2025
+  - id: "2024-2"
+    label: 2024년 2학기
+    label_en: Fall 2024
+  - id: "2024-1"
+    label: 2024년 1학기
+    label_en: Spring 2024
+
+courses:
+  - name: Recommendation System
+    code: LH001200
+    area: recsys
+    offered:
+      - { term: "2026-1", sections: 1 }
+      - { term: "2025-1", sections: 1 }
+      - { term: "2024-1", sections: 1 }
+
+  - name: Cloud Computing AI
+    code: LH001300
+    offered:
+      - { term: "2026-1", sections: 2 }
+      - { term: "2025-1", sections: 2 }
+      - { term: "2024-1", sections: 2 }
+
+  - name: Natural Language Processing
+    code: LD047100
+    area: language
+    offered:
+      - { term: "2025-2", sections: 2 }
+      - { term: "2024-2", sections: 2 }
+
+  - name: Generative AI Project
+    code: LH002400
+    area: multimodal
+    offered:
+      - { term: "2025-2", sections: 1 }
+      - { term: "2024-2", sections: 1 }
+
+  - name: Entrepreneurship Seminar
+    code: LD048100
+    offered:
+      - { term: "2025-2", sections: 1 }

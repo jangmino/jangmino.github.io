@@ -1,0 +1,17 @@
+# 개인정보가 담긴 원본 자료 — 절대 공개 저장소에 올리지 않는다
+references/
+
+# Jekyll 빌드 산출물
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+.bundle/
+Gemfile.lock
+
+# OS
+.DS_Store
+
+# 브라우저 자동화 도구 임시 파일
+.playwright-mcp/

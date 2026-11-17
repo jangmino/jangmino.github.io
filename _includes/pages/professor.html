@@ -1,0 +1,112 @@
+{%- include lang.html -%}
+{%- assign pf = ui.professor -%}
+{%- assign prof = site.data.professor -%}
+{%- assign bio = prof.bio -%}
+{%- assign interests = prof.interests -%}
+{%- if lang == "en" -%}
+  {%- assign bio = prof.bio_en | default: prof.bio -%}
+  {%- assign interests = prof.interests_en | default: prof.interests -%}
+{%- endif -%}
+
+<section class="section section--first">
+  <div class="wrap profile">
+    <aside class="profile__side">
+      <img class="profile__photo" src="{{ '/assets/img/professor.jpg' | relative_url }}" alt="{{ pf.photo_alt }}" width="720" height="778">
+      {%- if lang == "en" %}
+      <p class="profile__name">{{ site.pi.name_en }} <span class="profile__en" lang="ko">{{ site.pi.name }}</span></p>
+      <p class="profile__role">{{ site.pi.title_en }}, {{ ui.affiliation }}</p>
+      {%- else %}
+      <p class="profile__name">{{ site.pi.name }} <span class="profile__en">{{ site.pi.name_en }}</span></p>
+      <p class="profile__role">{{ ui.affiliation }} {{ site.pi.title }}</p>
+      {%- endif %}
+
+      <ul class="profile__links">
+        {%- if site.pi.email != "" %}
+        <li><span class="mono">mail</span><a href="mailto:{{ site.pi.email }}">{{ site.pi.email }}</a></li>
+        {%- endif %}
+        {%- if site.pi.phone != "" %}
+        <li><span class="mono">tel</span>{{ site.pi.phone }}</li>
+        {%- endif %}
+        {%- if site.pi.office != "" %}
+        <li><span class="mono">office</span>{% include loc.html o=site.pi k="office" %}</li>
+        {%- endif %}
+        {%- if site.pi.github != "" %}
+        <li><span class="mono">github</span><a href="https://github.com/{{ site.pi.github }}" rel="noopener">{{ site.pi.github }}</a></li>
+        {%- endif %}
+        {%- if site.pi.scholar != "" %}
+        <li><span class="mono">scholar</span><a href="{{ site.pi.scholar }}" rel="noopener">Google Scholar</a></li>
+        {%- endif %}
+        {%- if site.pi.orcid != "" %}
+        <li><span class="mono">orcid</span><a href="{{ site.pi.orcid }}" rel="noopener">ORCID</a></li>
+        {%- endif %}
+        {%- if site.pi.huggingface != "" %}
+        <li><span class="mono">hf</span><a href="{{ site.pi.huggingface }}" rel="noopener">Hugging Face</a></li>
+        {%- endif %}
+      </ul>
+    </aside>
+
+    <div class="profile__main">
+      <div class="profile__block">
+        <p class="eyebrow"><span class="eyebrow__no">01</span> About</p>
+        {%- for para in bio %}
+        <p class="profile__bio">{{ para }}</p>
+        {%- endfor %}
+        <p class="chips">
+          {%- for i in interests %}<span class="chip">{{ i }}</span>{% endfor -%}
+        </p>
+      </div>
+
+      <div class="profile__block">
+        <p class="eyebrow"><span class="eyebrow__no">02</span> Experience</p>
+        <h2 class="profile__h">{{ pf.experience }}</h2>
+        <ol class="timeline">
+          {%- for c in prof.career %}
+          <li class="timeline__row{% if c.current %} is-current{% endif %}">
+            <p class="timeline__period mono">{{ c.period }}{% if c.current %} {{ ui.present }}{% endif %}</p>
+            <p class="timeline__main"><b>{% include loc.html o=c k="org" %}</b><span>{% include loc.html o=c k="title" %}</span></p>
+          </li>
+          {%- endfor %}
+        </ol>
+      </div>
+
+      <div class="profile__block">
+        <p class="eyebrow"><span class="eyebrow__no">03</span> Education</p>
+        <h2 class="profile__h">{{ pf.education }}</h2>
+        <ol class="timeline">
+          {%- for e in prof.education %}
+          <li class="timeline__row">
+            <p class="timeline__period mono">{{ e.period }}</p>
+            <p class="timeline__main"><b>{% include loc.html o=e k="org" %}</b><span>{% include loc.html o=e k="title" %}</span></p>
+          </li>
+          {%- endfor %}
+        </ol>
+      </div>
+
+      <div class="profile__block">
+        <p class="eyebrow"><span class="eyebrow__no">04</span> Service</p>
+        <h2 class="profile__h">{{ pf.service }}</h2>
+        <ol class="timeline">
+          {%- for s in site.data.projects.service %}
+          <li class="timeline__row{% if s.ongoing %} is-current{% endif %}">
+            <p class="timeline__period mono">{{ s.period }}{% if s.ongoing %} {{ ui.present }}{% endif %}</p>
+            <p class="timeline__main"><b>{% include loc.html o=s k="org" %}</b><span>{% include loc.html o=s k="title" %}{% if s.note %} · {% include loc.html o=s k="note" %}{% endif %}</span></p>
+          </li>
+          {%- endfor %}
+        </ol>
+        <p class="profile__more">
+          <a class="sec-more" href="{{ lp | append: '/research/' | relative_url }}#projects">{{ pf.more_projects }} {% include icon.html name="arrow" %}</a>
+          <a class="sec-more" href="{{ lp | append: '/publications/' | relative_url }}">{{ pf.more_pubs }} {% include icon.html name="arrow" %}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="outside" aria-label="{{ pf.outside_aria }}">
+  <div class="wrap">
+    <figure class="outside__figure">
+      <img src="{{ '/assets/img/hallasan.jpg' | relative_url }}" alt="{{ pf.outside_alt }}" width="1800" height="832" loading="lazy">
+      <figcaption class="mono">{{ pf.outside_caption }}</figcaption>
+    </figure>
+  </div>
+</section>

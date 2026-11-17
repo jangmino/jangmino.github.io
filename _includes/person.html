@@ -1,0 +1,21 @@
+{%- comment -%}
+  재학생 카드 한 장.  사용: {% include person.html s=student fallback="학부연구생" %}
+  영어 페이지: name_en 이 있으면 영문 이름과 머리글자를 쓰고, 한글 이름을 아래에 함께 보여 준다.
+{%- endcomment -%}
+{%- assign who = include.s -%}
+<li class="person">
+  {%- if lang == "en" and who.name_en %}
+  {%- assign parts = who.name_en | split: " " %}
+  <span class="person__mono" aria-hidden="true">{% for part in parts limit: 2 %}{{ part | slice: 0 }}{% endfor %}</span>
+  <span class="person__body">
+    <span class="person__name">{{ who.name_en }}</span>
+    <span class="person__note" lang="ko">{{ who.name }}</span>
+  </span>
+  {%- else %}
+  <span class="person__mono" aria-hidden="true">{{ who.name | slice: 1, 2 }}</span>
+  <span class="person__body">
+    <span class="person__name"{% if lang == "en" %} lang="ko"{% endif %}>{{ who.name }}</span>
+    <span class="person__note">{% if who.note %}{% include loc.html o=who k="note" %}{% else %}{{ include.fallback }}{% endif %}</span>
+  </span>
+  {%- endif %}
+</li>

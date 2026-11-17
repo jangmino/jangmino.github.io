@@ -1,0 +1,11 @@
+{%- comment -%}
+  데이터 항목에서 현재 언어에 맞는 값을 출력한다.
+  영어 페이지에서는 "<필드>_en" 을 쓰고, 없으면 한국어 값을 그대로 쓴다.
+  사용: {% include loc.html o=item k="title" %}
+{%- endcomment -%}
+{%- if page.lang == "en" -%}
+  {%- assign _loc_key = include.k | append: "_en" -%}
+  {{- include.o[_loc_key] | default: include.o[include.k] -}}
+{%- else -%}
+  {{- include.o[include.k] -}}
+{%- endif -%}

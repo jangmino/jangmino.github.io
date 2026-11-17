@@ -1,0 +1,82 @@
+{%- include lang.html -%}
+{%- assign pu = ui.publications -%}
+{%- assign pubs = site.data.publications -%}
+
+<nav class="subnav" aria-label="{{ pu.subnav_aria }}">
+  <div class="wrap subnav__inner">
+    <a class="subnav__link" href="#journals">Journals <span class="mono">{{ pubs.journals.size }}</span></a>
+    <a class="subnav__link" href="#conferences">Conferences <span class="mono">{{ pubs.conferences.size }}</span></a>
+    <a class="subnav__link" href="#books">Books <span class="mono">{{ pubs.books.size }}</span></a>
+    <a class="subnav__link" href="#articles">Articles <span class="mono">{{ pubs.articles.size }}</span></a>
+  </div>
+</nav>
+
+<section class="section section--first" id="journals">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">01</span> Journals</p>
+      <h2 class="sec-title">{{ pu.journals }}</h2>
+    </div>
+
+    {%- assign by_year = pubs.journals | group_by: "year" | sort: "name" | reverse %}
+    {%- for group in by_year %}
+    <div class="year-block">
+      <p class="year-block__year mono">{{ group.name }}</p>
+      <ul class="pub-list">
+        {%- for p in group.items %}
+          {% include pub.html p=p hide_year=true %}
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section section--tint" id="conferences">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">02</span> Conferences</p>
+      <h2 class="sec-title">{{ pu.conferences }}</h2>
+    </div>
+
+    {%- assign by_year = pubs.conferences | group_by: "year" | sort: "name" | reverse %}
+    {%- for group in by_year %}
+    <div class="year-block">
+      <p class="year-block__year mono">{{ group.name }}</p>
+      <ul class="pub-list">
+        {%- for p in group.items %}
+          {% include pub.html p=p hide_year=true %}
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section" id="books">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">03</span> Books</p>
+      <h2 class="sec-title">{{ pu.books }}</h2>
+    </div>
+    <ul class="pub-list pub-list--flat">
+      {%- for p in pubs.books %}
+        {% include pub.html p=p %}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--tint" id="articles">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">04</span> Articles</p>
+      <h2 class="sec-title">{{ pu.articles }}</h2>
+    </div>
+    <ul class="pub-list pub-list--flat">
+      {%- for p in pubs.articles %}
+        {% include pub.html p=p %}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,74 @@
+# ─────────────────────────────────────────────────────────────
+#  지도교수 이력 (Professor 페이지)
+#  · _en 으로 끝나는 항목은 영어 페이지용
+# ─────────────────────────────────────────────────────────────
+
+bio:
+  - >-
+    서울대학교 컴퓨터공학과에서 학사·석사·박사 학위를 받았습니다. 이후 NAVER와
+    위메프에서 14년간 산업 현장을 경험했고,
+    2020년부터 성신여자대학교 AI융합학부에서 학생들을 가르치며 연구하고 있습니다.
+  - >-
+    산업 현장의 경험을 바탕으로 생성형 AI를 추천 시스템, 금융 공학, 언어 모델,
+    멀티모달 모델에 응용하는 연구를 이어 가고 있으며, 기업 자문과 디지털 플랫폼·AI
+    정책 자문을 통해 연구실 밖 현실의 문제와도 꾸준히 만나고 있습니다.
+
+bio_en:
+  - >-
+    Jangmin Oh received his B.S., M.S., and Ph.D. degrees in computer engineering from Seoul
+    National University. He then spent 14 years in industry at NAVER and Wemakeprice, and since
+    2020 he has been teaching and doing research at the School of AI Convergence, Sungshin
+    Women's University.
+  - >-
+    Drawing on that industry experience, he applies generative AI to recommender systems,
+    financial engineering, language models, and multimodal models. Through corporate advisory
+    work and policy advice on digital platforms and AI, he stays in close contact with problems
+    outside the lab.
+
+interests:
+  - 추천 시스템
+  - 금융 공학
+  - 생성형 언어 모델
+  - 멀티모달 모델
+  - AI·디지털 플랫폼 정책
+
+interests_en:
+  - Recommender systems
+  - Financial engineering
+  - Generative language models
+  - Multimodal models
+  - AI and digital platform policy
+
+education:
+  - period: 1999 – 2006
+    title: 박사, 컴퓨터공학
+    title_en: Ph.D. in Computer Engineering
+    org: 서울대학교 컴퓨터공학과
+    org_en: Seoul National University
+  - period: 1997 – 1999
+    title: 석사, 컴퓨터공학
+    title_en: M.S. in Computer Engineering
+    org: 서울대학교 컴퓨터공학과
+    org_en: Seoul National University
+  - period: 1993 – 1997
+    title: 학사, 컴퓨터공학
+    title_en: B.S. in Computer Engineering
+    org: 서울대학교 컴퓨터공학과
+    org_en: Seoul National University
+
+career:
+  - period: 2020 –
+    title: 교수
+    title_en: Professor
+    org: 성신여자대학교 AI융합학부
+    org_en: School of AI Convergence, Sungshin Women's University
+    current: true
+  - period: 2010 – 2020
+    title: 이사
+    title_en: Director
+    org: 위메프
+    org_en: Wemakeprice
+  - period: 2006 – 2010
+    title: 차장
+    title_en: Senior Manager
+    org: NAVER

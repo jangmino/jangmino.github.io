@@ -1,0 +1,51 @@
+# ─────────────────────────────────────────────────────────────
+#  AIDEN Lab 홈페이지 설정
+#  내용(멤버·논문·과제·강의)은 _data/ 폴더의 yml 파일에서 수정한다.
+# ─────────────────────────────────────────────────────────────
+title: AIDEN Lab
+title_full: Artificial Intelligence Development and ENgineering Lab
+tagline: 현실의 문제를 푸는 AI를 연구하고, 만듭니다.
+description: >-
+  성신여자대학교 AI융합학부 AIDEN Lab. 생성형 AI를 추천 시스템, 금융 공학,
+  언어 모델, 멀티모달 모델에 응용하는 실무 중심 연구실입니다.
+
+url: https://jangmino.github.io
+baseurl: ""
+lang: ko
+
+affiliation: 성신여자대학교 AI융합학부
+affiliation_en: Sungshin Women's University
+location: Seoul, Republic of Korea
+
+# 지도교수 / 연락처 ── 비워 두면 해당 항목은 화면에 나타나지 않는다
+pi:
+  name: 오장민
+  name_en: Jangmin Oh
+  title: 교수
+  title_en: Professor
+  email: jangmin.oh@sungshin.ac.kr
+  office: ""          # 예: 수정관 A동 000호
+  phone: ""           # 예: 02-000-0000
+  github: jangmino
+  scholar: ""         # Google Scholar 프로필 URL
+  orcid: ""           # ORCID URL
+  huggingface: ""     # Hugging Face 프로필 URL
+
+permalink: pretty
+markdown: kramdown
+
+# 언어: 기본은 한국어, en/ 폴더 아래 페이지는 영어
+defaults:
+  - scope: { path: "" }
+    values: { lang: ko }
+  - scope: { path: "en" }
+    values: { lang: en }
+
+exclude:
+  - references
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - images/mt_hanlla.JPG
+  - .playwright-mcp

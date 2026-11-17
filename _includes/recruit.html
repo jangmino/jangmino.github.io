@@ -1,0 +1,27 @@
+{%- assign rc = ui.recruit -%}
+<section class="section recruit" id="join">
+  <div class="wrap">
+    <div class="recruit__panel">
+      <div class="recruit__lead">
+        <p class="eyebrow eyebrow--on-dark">Join us</p>
+        <h2 class="recruit__title">{{ rc.title }}</h2>
+        <p class="recruit__text">{{ rc.text }}</p>
+        {%- if site.pi.email != "" %}
+        <p class="recruit__actions">
+          <a class="btn btn--light" href="mailto:{{ site.pi.email }}?subject={{ rc.mail_subject | url_encode | replace: '+', '%20' }}">{% include icon.html name="mail" %} {{ rc.cta }}</a>
+          <span class="recruit__mail mono">{{ site.pi.email }}</span>
+        </p>
+        {%- endif %}
+      </div>
+
+      <div class="recruit__fit">
+        <p class="recruit__fit-head"><span class="tag tag--solid">{{ rc.fit_tag }}</span> {{ rc.fit_head }}</p>
+        <ol class="recruit__list">
+          {%- for item in rc.fit_html %}
+          <li>{{ item }}</li>
+          {%- endfor %}
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>

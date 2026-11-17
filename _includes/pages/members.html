@@ -1,0 +1,80 @@
+{%- include lang.html -%}
+{%- assign mu = ui.members -%}
+{%- assign m = site.data.members -%}
+
+<section class="section section--first">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">01</span> Principal investigator</p>
+      <h2 class="sec-title">{{ mu.pi_title }}</h2>
+    </div>
+
+    <a class="pi-card" href="{{ lp | append: '/professor/' | relative_url }}">
+      <img class="pi-card__photo" src="{{ '/assets/img/professor.jpg' | relative_url }}" alt="{{ ui.professor.photo_alt }}" width="720" height="778" loading="lazy">
+      <span class="pi-card__body">
+        {%- if lang == "en" %}
+        <span class="pi-card__name">{{ site.pi.name_en }} <span class="pi-card__en" lang="ko">{{ site.pi.name }}</span></span>
+        <span class="pi-card__role">{{ site.pi.title_en }}, {{ ui.affiliation }}</span>
+        {%- else %}
+        <span class="pi-card__name">{{ site.pi.name }} <span class="pi-card__en">{{ site.pi.name_en }}</span></span>
+        <span class="pi-card__role">{{ ui.affiliation }} {{ site.pi.title }}</span>
+        {%- endif %}
+        <span class="pi-card__line">{{ mu.pi_line }}</span>
+        <span class="pi-card__more">{{ mu.pi_more }} {% include icon.html name="arrow" %}</span>
+      </span>
+    </a>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">02</span> Students</p>
+      <h2 class="sec-title">{{ mu.students_title }}</h2>
+    </div>
+
+    {%- if m.graduate.size > 0 %}
+    <h3 class="group-title">{{ mu.grad }} <span class="group-title__count mono">{{ m.graduate.size }}</span></h3>
+    <ul class="people">
+      {%- for s in m.graduate %}
+        {% include person.html s=s fallback=mu.grad %}
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+
+    <h3 class="group-title">{{ mu.undergrad }} <span class="group-title__count mono">{{ m.undergraduate.size }}</span></h3>
+    <ul class="people">
+      {%- for s in m.undergraduate %}
+        {% include person.html s=s fallback=mu.undergrad %}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">03</span> Alumni</p>
+      <h2 class="sec-title">{{ mu.alumni_title }}</h2>
+      <p class="sec-desc">{{ mu.alumni_desc }}</p>
+    </div>
+
+    <ul class="alumni">
+      {%- for s in m.alumni %}
+      <li class="alumni__row">
+        {%- if lang == "en" and s.name_en %}
+        <span class="alumni__name">{{ s.name_en }} <span class="alumni__ko" lang="ko">{{ s.name }}</span></span>
+        {%- else %}
+        <span class="alumni__name"{% if lang == "en" %} lang="ko"{% endif %}>{{ s.name }}</span>
+        {%- endif %}
+        {%- if s.next %}
+        <span class="alumni__arrow" aria-hidden="true">→</span>
+        <span class="alumni__next">{% include loc.html o=s k="next" %}{% if s.kind %} <span class="tag">{% include loc.html o=s k="kind" %}</span>{% endif %}</span>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+{% include recruit.html %}

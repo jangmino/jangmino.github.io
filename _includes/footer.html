@@ -1,0 +1,45 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__about">
+      <p class="site-footer__name">AIDEN Lab</p>
+      <p class="site-footer__full">{% include acronym.html %}</p>
+      <p class="site-footer__addr">{{ ui.affiliation }}<br>{{ ui.location }}</p>
+    </div>
+
+    <nav class="site-footer__nav" aria-label="{{ ui.footer_nav_aria }}">
+      <p class="site-footer__label">Menu</p>
+      <ul>
+        <li><a href="{{ lp | append: '/' | relative_url }}">Home</a></li>
+        {%- for item in site.data.nav %}
+        <li><a href="{{ lp | append: item.url | relative_url }}">{{ item.label }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+
+    <div class="site-footer__contact">
+      <p class="site-footer__label">Contact</p>
+      <ul>
+        {%- if site.pi.email != "" %}
+        <li><a href="mailto:{{ site.pi.email }}">{{ site.pi.email }}</a></li>
+        {%- endif %}
+        {%- if site.pi.phone != "" %}
+        <li>{{ site.pi.phone }}</li>
+        {%- endif %}
+        {%- if site.pi.office != "" %}
+        <li>{% include loc.html o=site.pi k="office" %}</li>
+        {%- endif %}
+        {%- if site.pi.github != "" %}
+        <li><a href="https://github.com/{{ site.pi.github }}" rel="noopener">github.com/{{ site.pi.github }}</a></li>
+        {%- endif %}
+        {%- if site.pi.scholar != "" %}
+        <li><a href="{{ site.pi.scholar }}" rel="noopener">Google Scholar</a></li>
+        {%- endif %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__base">
+    <p>© {{ site.time | date: '%Y' }} AIDEN Lab, {{ site.affiliation_en }}.</p>
+    <p class="mono">Last updated {{ site.time | date: '%Y.%m.%d' }}</p>
+  </div>
+</footer>

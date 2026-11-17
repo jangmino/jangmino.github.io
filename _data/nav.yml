@@ -1,0 +1,16 @@
+# 상단 메뉴
+- label: Research
+  label_ko: 연구
+  url: /research/
+- label: Members
+  label_ko: 구성원
+  url: /members/
+- label: Publications
+  label_ko: 논문
+  url: /publications/
+- label: Teaching
+  label_ko: 강의
+  url: /teaching/
+- label: Professor
+  label_ko: 지도교수
+  url: /professor/

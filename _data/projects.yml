@@ -1,0 +1,175 @@
+# ─────────────────────────────────────────────────────────────
+#  연구 과제 · 산학 협력 · 대외 활동
+#  · 새 항목은 각 목록의 맨 위에 추가한다 (최신순).
+#  · ongoing: true → "진행 중" 표시
+#  · partner / amount / role 은 선택 항목 (지우면 화면에서도 사라진다)
+#  · _en 으로 끝나는 항목은 영어 페이지용. 비워 두면 한국어가 그대로 나온다.
+# ─────────────────────────────────────────────────────────────
+
+projects:
+  - period: 2026.07 –
+    ongoing: true
+    title: 고령자 환경 맞춤 AI 능동형 대화 기반 개인 맞춤형 복약관리 및 멘탈케어 디스펜서 상용화
+    title_en: Commercialization of a Personalized Medication-Management and Mental-Care Dispenser Based on Proactive Conversational AI for Older Adults
+    partner: 서울경제진흥원 인공지능 기술사업화 지원사업 (주관 알고케어)
+    partner_en: "Seoul Business Agency (SBA), AI Technology Commercialization Program (lead: Algocare)"
+    type: 공공과제
+    type_en: Public grant
+    role: 연구책임자
+    role_en: PI
+
+  - period: 2024.12 – 2025.05
+    title: 핀테크 서비스 고도화를 위한 연구 개발
+    title_en: R&D for Advancing Fintech Services
+    partner: 한패스
+    partner_en: Hanpass
+    type: 산업 자문
+    type_en: Industry advisory
+    role: 연구책임자
+    role_en: PI
+    amount: 5천만 원
+    amount_en: KRW 50M
+
+  - period: "2024"
+    title: 배달 대행 플랫폼 고도화 연구 및 기술 개발
+    title_en: Research and Technology Development for Advancing a Delivery-Agency Platform
+    type: 산업 자문
+    type_en: Industry advisory
+    role: 연구책임자
+    role_en: PI
+
+  - period: 2023.01 – 2023.12
+    title: 배달 대행 플랫폼 고도화 연구 및 기술 개발
+    title_en: Research and Technology Development for Advancing a Delivery-Agency Platform
+    partner: 만나플래닛
+    partner_en: Manna Planet
+    type: 산업 자문
+    type_en: Industry advisory
+    role: 연구책임자
+    role_en: PI
+    amount: 1억 원
+    amount_en: KRW 100M
+
+  - period: 2023.05 – 2023.08
+    title: 추천 알고리즘 및 시스템 연구 개발
+    title_en: R&D of Recommendation Algorithms and Systems
+    partner: 캐처스
+    partner_en: Katcher's
+    type: 산업 용역
+    type_en: Industry contract
+    role: 연구책임자
+    role_en: PI
+    amount: 2천만 원
+    amount_en: KRW 20M
+
+  - period: 2022.01 – 2022.12
+    title: 배달 대행 플랫폼 고도화 연구 개발
+    title_en: R&D for Advancing a Delivery-Agency Platform
+    partner: 만나플래닛
+    partner_en: Manna Planet
+    type: 산업 자문
+    type_en: Industry advisory
+    role: 연구책임자
+    role_en: PI
+    amount: 1억 원
+    amount_en: KRW 100M
+
+  - period: 2022.11 – 2022.12
+    title: 의류상품 사이즈 실측 모델 연구 개발
+    title_en: R&D of a Garment Size Measurement Model
+    partner: 솔디자인플랜
+    partner_en: Sol Design Plan
+    type: 산업 자문
+    type_en: Industry advisory
+    role: 연구책임자
+    role_en: PI
+    amount: 1천5백만 원
+    amount_en: KRW 15M
+
+  - period: 2021.09 – 2021.12
+    title: 빅데이터 기반 상품 특정 알고리즘 기술
+    title_en: Big-Data-Based Product Identification Algorithms
+    partner: 만나플래닛
+    partner_en: Manna Planet
+    type: 산업 용역
+    type_en: Industry contract
+    role: 연구책임자
+    role_en: PI
+    amount: 2천만 원
+    amount_en: KRW 20M
+
+  - period: "2021"
+    title: 인공지능을 활용한 미세먼지 중기예측 도구 개발 (III)
+    title_en: Development of an AI-Based Medium-Range Fine Dust Forecasting Tool (III)
+    partner: 고려대학교
+    partner_en: Korea University
+    type: 연구과제
+    type_en: Research project
+    role: 참여연구원
+    role_en: Researcher
+
+# 정책 자문 · 위원회 활동
+service:
+  - period: 2026.02 –
+    ongoing: true
+    title: 자문
+    title_en: Advisor
+    org: 공정거래위원회
+    org_en: Korea Fair Trade Commission (KFTC)
+
+  - period: 2023.03 –
+    ongoing: true
+    title: 디지털플랫폼 정책 포럼 위원
+    title_en: Member, Digital Platform Policy Forum
+    org: 정보통신정책연구원 (KISDI)
+    org_en: Korea Information Society Development Institute (KISDI)
+    note: 2023 · 2024 · 2025 · 2026년 연속 위촉
+    note_en: Appointed each year, 2023 to 2026
+
+# 홈 화면 "Recent Highlights" (위에서부터 5개가 노출된다)
+news:
+  - date: "2026.11"
+    tag: 논문
+    tag_en: Paper
+    text: 학부연구생 이가연·김지연의 논문이 한국통신학회 추계종합학술발표회(KICS 2026) 발표 논문으로 채택되었습니다. 그래프·텍스트·이미지를 융합한 다음 상품 추천을 다룹니다.
+    text_en: A paper by undergraduate researchers Gayeon Lee and Jiyeon Kim was accepted for presentation at the KICS Fall Conference 2026. It covers next-item recommendation that fuses graph, text, and image views.
+  - date: "2026.07"
+    tag: 과제
+    tag_en: Project
+    text: 서울경제진흥원 「인공지능 기술사업화 지원사업」 과제를 시작했습니다. 알고케어와 함께 고령자 맞춤형 AI 복약관리와 멘탈케어 디스펜서 상용화를 연구합니다.
+    text_en: We started a project under the Seoul Business Agency's AI Technology Commercialization Program. Together with Algocare, we are working toward a personalized AI medication-management and mental-care dispenser for older adults.
+  - date: "2026.06"
+    tag: 논문
+    tag_en: Paper
+    text: 학부연구생 김지연·김채린이 한국컴퓨터종합학술대회(KCC 2026)에서 각각 논문을 발표했습니다. 자기지도학습 추천 시스템과, LLM의 수학적 추론 능력을 높이는 정렬 프레임워크를 다뤘습니다.
+    text_en: Undergraduate researchers Jiyeon Kim and Chaerin Kim each presented a paper at the Korea Computer Congress (KCC 2026), one on self-supervised recommendation and one on an alignment framework for improving mathematical reasoning in LLMs.
+  - date: "2026.03"
+    tag: 정책
+    tag_en: Policy
+    text: 오장민 교수가 정보통신정책연구원(KISDI) 디지털플랫폼 정책 포럼 위원으로 4년 연속 위촉되었습니다.
+    text_en: Prof. Jangmin Oh was appointed to the KISDI Digital Platform Policy Forum for the fourth year in a row.
+  - date: "2026.02"
+    tag: 정책
+    tag_en: Policy
+    text: 공정거래위원회 자문 활동을 시작했습니다.
+    text_en: Prof. Oh began advisory work for the Korea Fair Trade Commission.
+  - date: "2025.06"
+    tag: 기고
+    tag_en: Article
+    text: 동아비즈니스리뷰(DBR) 2025년 6월 Issue 2에 AI 기술의 수직적 통합을 다룬 기고 2편이 실렸습니다.
+    text_en: Two articles on the vertical integration of AI technology appeared in Dong-A Business Review (DBR), June 2025, Issue 2.
+  - date: "2024.12"
+    tag: 산학
+    tag_en: Industry
+    text: 한패스와 핀테크 서비스 고도화를 위한 산학 협력을 시작했습니다.
+    text_en: We began an industry collaboration with Hanpass on advancing fintech services.
+  - date: "2024"
+    tag: 출간
+    tag_en: Book
+    text: 공저 『생성형 AI와 법』(박영사)이 출간되었습니다.
+    text_en: The co-authored book Generative AI and Law (Parkyoungsa) was published.
+  - date: "2024"
+    tag: 논문
+    tag_en: Paper
+    text: IEEE Access, Applied Sciences 등 SCIE 저널에 논문 2편이 게재되었습니다.
+    text_en: Two papers were published in the SCIE journals IEEE Access and Applied Sciences.

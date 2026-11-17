@@ -1,0 +1,147 @@
+{%- include lang.html -%}
+{%- assign h = ui.home -%}
+{%- assign pubs = site.data.publications -%}
+{%- assign n_scie = pubs.journals | where: "index", "SCIE" | size -%}
+{%- assign n_projects = site.data.projects.projects | size -%}
+{%- assign n_grad_school = site.data.members.alumni | where: "kind", "진학" | size -%}
+
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--on-dark">{{ ui.affiliation }}</p>
+      <h1 class="hero__title">
+        <span class="sr-only">AIDEN Lab — </span>{{ h.title_html }}
+      </h1>
+      <p class="hero__name">{% include acronym.html %}</p>
+      <p class="hero__lede">{{ h.lede }}</p>
+      <p class="hero__actions">
+        <a class="btn btn--accent" href="{{ lp | append: '/research/' | relative_url }}">{{ h.cta_research }} {% include icon.html name="arrow" %}</a>
+        <a class="btn btn--ghost-dark" href="#join">{{ h.cta_join }}</a>
+      </p>
+    </div>
+
+    <div class="hero__viz" aria-hidden="true">
+      <canvas class="hero__canvas" id="hero-canvas"></canvas>
+      <p class="hero__viz-meta mono">
+        <span>x<sub>T</sub> ~ N(0, I)</span>
+        <span class="hero__viz-t" id="hero-t">t = 1000</span>
+        <span>x<sub>0</sub></span>
+      </p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <dl class="stats">
+      <div class="stats__item">
+        <dt>{{ h.stats.industry.label }}</dt>
+        <dd><b>14</b>{{ h.stats.industry.unit }}</dd>
+        <dd class="stats__note">{{ h.stats.industry.note }}</dd>
+      </div>
+      <div class="stats__item">
+        <dt>{{ h.stats.scie.label }}</dt>
+        <dd><b>{{ n_scie }}</b>{{ h.stats.scie.unit }}</dd>
+        <dd class="stats__note">{{ h.stats.scie.note }}</dd>
+      </div>
+      <div class="stats__item">
+        <dt>{{ h.stats.projects.label }}</dt>
+        <dd><b>{{ n_projects }}</b>{{ h.stats.projects.unit }}</dd>
+        <dd class="stats__note">{{ h.stats.projects.note }}</dd>
+      </div>
+      <div class="stats__item">
+        <dt>{{ h.stats.alumni.label }}</dt>
+        <dd><b>{{ n_grad_school }}</b>{{ h.stats.alumni.unit }}</dd>
+        <dd class="stats__note">{{ h.stats.alumni.note }}</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="research">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">01</span> Research</p>
+      <h2 class="sec-title">{{ h.research_title }}</h2>
+      <a class="sec-more" href="{{ lp | append: '/research/' | relative_url }}">{{ h.research_more }} {% include icon.html name="arrow" %}</a>
+    </div>
+
+    <ul class="area-grid">
+      {%- for area in site.data.research.areas %}
+      <li>
+        <a class="area-card" href="{{ lp | append: '/research/' | relative_url }}#{{ area.id }}">
+          <span class="area-card__top">
+            <span class="area-card__icon">{% include icon.html name=area.icon %}</span>
+            <span class="area-card__no mono">0{{ forloop.index }}</span>
+          </span>
+          {%- if lang == "ko" %}
+          <span class="area-card__en mono">{{ area.title_en }}</span>
+          {%- endif %}
+          <span class="area-card__title">{% include loc.html o=area k="title" %}</span>
+          <span class="area-card__text">{% include loc.html o=area k="summary" %}</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--tint" id="approach">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">02</span> How we work</p>
+      <h2 class="sec-title">{{ h.approach_title }}</h2>
+    </div>
+
+    <ol class="steps">
+      {%- for step in site.data.research.principles %}
+      <li class="steps__item">
+        <span class="steps__no mono">STEP {{ forloop.index }}</span>
+        <h3 class="steps__title">{% include loc.html o=step k="title" %}</h3>
+        <p class="steps__text">{% include loc.html o=step k="body" %}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+
+    <p class="stack mono" aria-label="{{ h.stack_aria }}">
+      <span class="stack__label">stack</span>
+      <span class="stack__item">transformers</span>
+      <span class="stack__item">diffusers</span>
+      <span class="stack__item">LLM fine-tuning</span>
+    </p>
+  </div>
+</section>
+
+<section class="section" id="highlights">
+  <div class="wrap split">
+    <div class="split__col">
+      <div class="sec-head sec-head--compact">
+        <p class="eyebrow"><span class="eyebrow__no">03</span> Recent highlights</p>
+        <h2 class="sec-title sec-title--sm">{{ h.news_title }}</h2>
+      </div>
+      <ul class="news">
+        {%- for item in site.data.projects.news limit: 5 %}
+        <li class="news__item">
+          <span class="news__date mono">{{ item.date }}</span>
+          <p class="news__text"><span class="tag">{% include loc.html o=item k="tag" %}</span> {% include loc.html o=item k="text" %}</p>
+        </li>
+        {%- endfor %}
+      </ul>
+      <a class="sec-more sec-more--block" href="{{ lp | append: '/research/' | relative_url }}#projects">{{ h.news_more }} {% include icon.html name="arrow" %}</a>
+    </div>
+
+    <div class="split__col">
+      <div class="sec-head sec-head--compact">
+        <p class="eyebrow"><span class="eyebrow__no">04</span> Selected publications</p>
+        <h2 class="sec-title sec-title--sm">{{ h.pubs_title }}</h2>
+      </div>
+      <ul class="pub-list pub-list--compact">
+        {%- assign featured = pubs.journals | where: "featured", true %}
+        {%- for p in featured limit: 3 %}
+          {% include pub.html p=p %}
+        {%- endfor %}
+      </ul>
+      <a class="sec-more sec-more--block" href="{{ lp | append: '/publications/' | relative_url }}">{{ h.pubs_more }} {% include icon.html name="arrow" %}</a>
+    </div>
+  </div>
+</section>
+
+{% include recruit.html %}

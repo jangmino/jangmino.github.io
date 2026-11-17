@@ -1,0 +1,107 @@
+{%- include lang.html -%}
+{%- assign r = ui.research -%}
+{%- assign all_pubs = site.data.publications.journals | concat: site.data.publications.conferences -%}
+
+<section class="section section--first">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">01</span> Research areas</p>
+      <h2 class="sec-title">{{ r.areas_title }}</h2>
+    </div>
+
+    <div class="area-list">
+      {%- for area in site.data.research.areas %}
+      {%- assign related = all_pubs | where: "area", area.id %}
+      <article class="area" id="{{ area.id }}">
+        <div class="area__head">
+          <span class="area__icon">{% include icon.html name=area.icon %}</span>
+          <p class="area__no mono">0{{ forloop.index }}</p>
+        </div>
+        <div class="area__body">
+          {%- if lang == "ko" %}
+          <p class="area__en mono">{{ area.title_en }}</p>
+          {%- endif %}
+          <h3 class="area__title">{% include loc.html o=area k="title" %}</h3>
+          <p class="area__text">{% include loc.html o=area k="body" %}</p>
+          <p class="chips">
+            {%- for k in area.keywords %}<span class="chip mono">{{ k }}</span>{% endfor -%}
+          </p>
+          {%- if related.size > 0 %}
+          <div class="area__pubs">
+            <p class="area__pubs-head mono">{{ r.related }}</p>
+            <ul>
+              {%- for p in related %}
+              <li>
+                {%- if p.doi %}<a href="https://doi.org/{{ p.doi }}" rel="noopener">{% include loc.html o=p k="title" %}</a>
+                {%- else %}{% include loc.html o=p k="title" %}{% endif %}
+                <span class="area__pubs-venue"><i>{% include loc.html o=p k="venue" %}</i>, {{ p.year }}</span>
+              </li>
+              {%- endfor %}
+            </ul>
+          </div>
+          {%- endif %}
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">02</span> Projects</p>
+      <h2 class="sec-title">{{ r.projects_title }}</h2>
+      <p class="sec-desc">{{ r.projects_desc }}</p>
+    </div>
+
+    <ol class="ledger">
+      {%- for p in site.data.projects.projects %}
+      <li class="ledger__row{% if p.ongoing %} is-ongoing{% endif %}">
+        <p class="ledger__period mono">{{ p.period }}{% if p.ongoing %} <span class="live">{{ ui.ongoing }}</span>{% endif %}</p>
+        <div class="ledger__main">
+          <h3 class="ledger__title">{% include loc.html o=p k="title" %}</h3>
+          {%- if p.partner %}<p class="ledger__partner">{% include loc.html o=p k="partner" %}</p>{% endif %}
+        </div>
+        <p class="ledger__meta">
+          <span class="tag">{% include loc.html o=p k="type" %}</span>
+          {%- if p.role %}<span class="ledger__role">{% include loc.html o=p k="role" %}</span>{% endif %}
+          {%- if p.amount %}<span class="ledger__amount mono">{% include loc.html o=p k="amount" %}</span>{% endif %}
+        </p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="service">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">03</span> Policy &amp; service</p>
+      <h2 class="sec-title">{{ r.service_title }}</h2>
+      <p class="sec-desc">{{ r.service_desc }}</p>
+    </div>
+
+    <ol class="ledger">
+      {%- for s in site.data.projects.service %}
+      <li class="ledger__row{% if s.ongoing %} is-ongoing{% endif %}">
+        <p class="ledger__period mono">{{ s.period }}{% if s.ongoing %} <span class="live">{{ ui.ongoing }}</span>{% endif %}</p>
+        <div class="ledger__main">
+          <h3 class="ledger__title">{% include loc.html o=s k="title" %}</h3>
+          <p class="ledger__partner">{% include loc.html o=s k="org" %}</p>
+        </div>
+        <p class="ledger__meta">
+          {%- if s.note %}<span class="ledger__role">{% include loc.html o=s k="note" %}</span>{% endif %}
+        </p>
+      </li>
+      {%- endfor %}
+    </ol>
+
+    <p class="aside-note">
+      {{ r.aside }}
+      <a href="{{ lp | append: '/publications/' | relative_url }}#books">{{ r.aside_link }}</a>
+    </p>
+  </div>
+</section>
+
+{% include recruit.html %}

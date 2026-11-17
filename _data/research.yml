@@ -1,0 +1,85 @@
+# ─────────────────────────────────────────────────────────────
+#  연구 분야
+#  · id 는 publications.yml 의 area 와 연결된다.
+#  · icon: recsys | finance | language | multimodal
+#  · title_en / summary_en / body_en: 영어 페이지용
+# ─────────────────────────────────────────────────────────────
+
+areas:
+  - id: recsys
+    icon: recsys
+    title: 추천 시스템
+    title_en: Recommender Systems
+    summary: 구매·행동 이력에서 사용자의 다음 선택을 읽어내는 추천 모델을 연구합니다.
+    summary_en: We study recommendation models that read a user's next choice from purchase and behavior histories.
+    body: >-
+      이커머스 현장의 대규모 구매 데이터를 바탕으로, 함께 구매한 상품 이력과 같은
+      실제 서비스 신호를 Transformer 기반 시퀀스 모델에 녹여 추천 품질을 끌어올리는
+      방법을 연구합니다.
+    keywords: [Sequential Recommendation, BERT, E-Commerce]
+    body_en: >-
+      Working with large-scale purchase data from e-commerce, we study how to feed real service
+      signals, such as items bought together, into Transformer-based sequence models to raise
+      recommendation quality.
+
+  - id: finance
+    icon: finance
+    title: 금융 공학
+    title_en: Financial AI
+    summary: 가격과 거래량의 패턴을 학습해 예측과 매매 의사결정으로 연결합니다.
+    summary_en: We learn patterns in price and trading volume and connect them to prediction and trading decisions.
+    body: >-
+      거래량 급감, 고변동성 구간 등 시장에서 반복되는 패턴을 지도학습으로 포착하여
+      단기 주가를 예측하고, 이를 신경망 기반 트레이딩 시스템으로 구현·검증합니다.
+    keywords: [Stock Prediction, Trading System, Time Series]
+    body_en: >-
+      We use supervised learning to capture patterns that recur in the market, such as sharp drops
+      in trading volume and periods of high volatility, to predict short-term stock prices, and we
+      implement and validate them as neural-network-based trading systems.
+
+  - id: language
+    icon: language
+    title: 언어 모델
+    title_en: Language Models
+    summary: 생성형 언어 모델을 미세조정해 실제 업무 데이터를 이해하고 처리하게 합니다.
+    summary_en: We fine-tune generative language models to understand and process real business data.
+    body: >-
+      대형 모델로 만든 라벨로 경량 오픈 모델을 미세조정하는 방식 등, 비용과 성능의
+      균형을 맞춘 언어 모델 응용을 연구합니다. 주문 내역에서 실제 상품명을 추출하거나
+      자연어로 주문을 자동화하는 문제에 적용해 왔습니다.
+    keywords: [LLM Fine-tuning, Information Extraction, Conversational AI]
+    body_en: >-
+      We study language-model applications that balance cost and performance, for example
+      fine-tuning small open models on labels produced by large models. We have applied this to
+      extracting actual product names from order records and to automating orders in natural language.
+
+  - id: multimodal
+    icon: multimodal
+    title: 멀티모달 · 생성형 AI
+    title_en: Multimodal & Generative AI
+    summary: 텍스트와 이미지를 함께 다루는 생성 모델의 개선과 응용을 탐구합니다.
+    summary_en: We explore improvements to, and applications of, generative models that handle text and images together.
+    body: >-
+      언어와 시각 정보를 함께 이해하고 생성하는 멀티모달 모델을 실제 서비스 문제에
+      적용합니다. Hugging Face transformers·diffusers 생태계의 최신 변화를 빠르게
+      반영하는 개발 방법론을 지향합니다.
+    keywords: [Vision-Language, Diffusion Models, Generative AI]
+    body_en: >-
+      We apply multimodal models that understand and generate both language and visual information
+      to real service problems, following a development practice that quickly reflects changes in
+      the Hugging Face transformers and diffusers ecosystem.
+
+# 연구 방식 (홈 화면 "How we work")
+principles:
+  - title: 현실의 문제에서 출발
+    title_en: Start from real problems
+    body: 산업 현장의 실제 데이터와 요구에서 연구 주제를 찾습니다. 산학 과제와 자문이 곧 연구의 재료입니다.
+    body_en: We find research topics in real data and real needs from industry. Our industry projects and advisory work are the raw material of our research.
+  - title: 최신 방법론으로 구현
+    title_en: Build with current methods
+    body: Hugging Face transformers·diffusers를 중심으로, 빠르게 바뀌는 AI 개발 방법론을 실습과 연구에 바로 반영합니다.
+    body_en: Centered on Hugging Face transformers and diffusers, we bring fast-moving AI development practice straight into our coursework and research.
+  - title: 논문과 포트폴리오로 완성
+    title_en: Finish with papers and portfolios
+    body: 결과는 SCIE 저널 논문으로, 그리고 취업과 진학에서 통하는 개발 포트폴리오로 남깁니다.
+    body_en: Results are published in SCIE journals and kept as development portfolios that carry weight in hiring and graduate admissions.

@@ -1,0 +1,161 @@
+# ─────────────────────────────────────────────────────────────
+#  연구 성과
+#  · 새 논문은 해당 목록의 맨 위에 추가한다 (최신순).
+#  · index: SCIE | KCI (저널 색인 배지)
+#  · area: research.yml 의 id — 연구 분야 카드에 "대표 논문"으로 연결된다 (선택)
+#  · featured: true → 홈 화면 "Selected Publications"에 노출
+#  · title_en / venue_en / detail_en / authors_en: 영어 페이지용 (한글로 된 항목에만 필요).
+#    제목은 원문을 그대로 보여 주고, title_en 은 그 아래에 번역 제목으로 덧붙는다.
+# ─────────────────────────────────────────────────────────────
+
+journals:
+  - year: 2024
+    authors: Jangmin Oh
+    title: Developing a Model for Extracting Actual Product Names from Order Item Descriptions Using Generative Language Models
+    venue: IEEE Access
+    detail: 12, pp. 122695–122701
+    doi: 10.1109/ACCESS.2024.3437197
+    index: SCIE
+    area: language
+    featured: true
+
+  - year: 2024
+    authors: Minseo Park and Jangmin Oh
+    title: "Enhancing E-Commerce Recommendation Systems with Multiple Item Purchase Data: A Bidirectional Encoder Representations from Transformers-Based Approach"
+    venue: Applied Sciences
+    detail: 14(16):7255
+    doi: 10.3390/app14167255
+    index: SCIE
+    area: recsys
+    featured: true
+
+  - year: 2024
+    authors: Jangmin Oh
+    title: Development of an Automatic Food Ordering App Using GPT-4 Labeling and Google Gemma-2B Fine-Tuning
+    venue: KIISE Transactions on Computing Practices
+    detail: 30(8), pp. 392–400
+    doi: 10.5626/KTCP.2024.30.8.392
+    index: KCI
+    area: language
+
+  - year: 2024
+    authors: Che-eun Baek, Yesl Kwon, and Jangmin Oh
+    title: Predicting of the Number of Diners in School Cafeteria; Including COVID-19 Pandemic Period Data
+    venue: Journal of KIISE
+    detail: 51(7), pp. 634–642
+    doi: 10.5626/JOK.2024.51.7.634
+    index: KCI
+
+  - year: 2022
+    authors: Jangmin Oh
+    title: Short-Term Stock Price Prediction by Supervised Learning of Rapid Volume Decrease Patterns
+    venue: IEICE Transactions on Information and Systems
+    detail: E105.D(8), pp. 1431–1442
+    doi: 10.1587/transinf.2021edp7243
+    index: SCIE
+    area: finance
+    featured: true
+
+  - year: 2022
+    authors: Jangmin Oh
+    title: Development of a stock trading system based on a neural network using highly volatile stock price patterns
+    venue: PeerJ Computer Science
+    detail: 8:e915
+    doi: 10.7717/peerj-cs.915
+    index: SCIE
+    area: finance
+
+conferences:
+  - year: 2026
+    authors: 김지연, 오장민
+    authors_en: Jiyeon Kim and Jangmin Oh
+    title: 동시구매 기반 그래프·텍스트 멀티뷰 융합을 통한 자기지도학습 추천 시스템
+    title_en: Self-Supervised Recommendation via Multi-View Fusion of Co-purchase Graph and Text Embeddings
+    venue: 한국컴퓨터종합학술대회 (KCC 2026)
+    venue_en: Korea Computer Congress 2026 (KCC 2026)
+    area: recsys
+
+  - year: 2026
+    authors: 김채린, 오장민
+    authors_en: Chaerin Kim and Jangmin Oh
+    title: LLM의 수학적 추론 능력 향상을 위한 SFT→DPO→GRPO 순차적 정렬 프레임워크에 대한 실험적 분석
+    title_en: An Experimental Analysis of the SFT→DPO→GRPO Sequential Alignment Framework for Improving Mathematical Reasoning in LLMs
+    venue: 한국컴퓨터종합학술대회 (KCC 2026)
+    venue_en: Korea Computer Congress 2026 (KCC 2026)
+    area: language
+
+  - year: 2026
+    authors: 이가연, 김지연, 오장민
+    authors_en: Gayeon Lee, Jiyeon Kim, and Jangmin Oh
+    title: 표현 크기 정규화를 적용한 그래프·텍스트·이미지 융합 기반 다음 상품 추천
+    title_en: Next-Item Recommendation with View-wise Normalized Graph, Text, and Image Fusion
+    venue: 한국통신학회 추계종합학술발표회 (KICS 2026)
+    venue_en: KICS Fall Conference 2026 (Korean Institute of Communications and Information Sciences)
+    area: recsys
+
+  - year: 2024
+    authors: 김관영, 오장민, 박찬덕
+    title: Hindsight Experience Replay 기반 강화학습을 이용한 Linear Quadratic Problem 해법에 대한 기초 연구
+    title_en: A Preliminary Study on Solving the Linear Quadratic Problem with Reinforcement Learning Based on Hindsight Experience Replay
+    venue: 제39회 제어로봇시스템학회 학술대회
+    venue_en: The 39th ICROS Annual Conference (Institute of Control, Robotics and Systems)
+
+  - year: 2024
+    authors: 황용석, 오장민, 신민호, 김의환, 박경서
+    title: 뉴스 검색 엔진을 통한 뉴스 소스 및 내용의 다양성 평가 — 다양성 지표와 임베딩 기반 콘텐츠 유사성 측정 방법
+    title_en: "Evaluating the Diversity of News Sources and Content in News Search Engines: Diversity Metrics and Embedding-Based Content Similarity"
+    venue: 한국방송학회 2024 봄철 정기학술대회
+    venue_en: 2024 Spring Conference of the Korean Association for Broadcasting and Telecommunication Studies
+    detail: pp. 43–48
+
+  - year: 2023
+    authors: Minseo Park and Jangmin Oh
+    title: Leveraging Concurrent Purchase History for Enhanced E-commerce Recommendations
+    venue: 한국인공지능학회 2023 하계 및 추계 학술대회 논문집
+    venue_en: Proceedings of the 2023 Summer and Fall Conference of the Korean Artificial Intelligence Association
+    area: recsys
+
+books:
+  - year: 2024
+    authors: 이성엽 외
+    authors_en: 이성엽 et al.
+    title: 생성형 AI와 법
+    title_en: Generative AI and Law
+    venue: 박영사
+    venue_en: Parkyoungsa
+    detail: "ISBN 9791130348193"
+    url: https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=349674523&start=slayer
+
+articles:
+  - year: 2025
+    authors: 오장민
+    authors_en: Jangmin Oh
+    title: 멀티모달, 콘텐츠 생성, 개발 플랫폼… AI 기술의 전 계층 수직적 통합
+    title_en: "Multimodal, Content Generation, Developer Platforms: The Vertical Integration of Every Layer of AI Technology"
+    venue: 동아비즈니스리뷰 (DBR)
+    venue_en: Dong-A Business Review (DBR)
+    detail: 2025년 6월 Issue 2
+    detail_en: June 2025, Issue 2
+    url: https://dbr.donga.com/article/view/1901/article_no/11716/ac/magazine
+
+  - year: 2025
+    authors: 오장민
+    authors_en: Jangmin Oh
+    title: 기업들, 구글 AI 단순 이용 넘어 피드백 제공해 윈윈 협력
+    title_en: "Beyond Simply Using Google's AI: Companies Give Feedback for Win-Win Collaboration"
+    venue: 동아비즈니스리뷰 (DBR)
+    venue_en: Dong-A Business Review (DBR)
+    detail: 2025년 6월 Issue 2
+    detail_en: June 2025, Issue 2
+    url: https://dbr.donga.com/article/view/1901/article_no/11717/ac/magazine
+
+  - year: 2023
+    authors: 오장민
+    authors_en: Jangmin Oh
+    title: "생성형 AI의 기술 진화 및 연구 동향: 언어 모델을 중심으로"
+    title_en: "The Technological Evolution and Research Trends of Generative AI: Focusing on Language Models"
+    venue: 정보통신정책연구원 KISDI AI Outlook
+    venue_en: KISDI AI Outlook (Korea Information Society Development Institute)
+    detail: 2023년 6월호
+    detail_en: June 2023
+    url: https://www.kisdi.re.kr/report/list.do?key=m2101113025377&arrMasterId=4333446

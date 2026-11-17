@@ -1,0 +1,77 @@
+{%- include lang.html -%}
+{%- assign tu = ui.teaching -%}
+{%- assign t = site.data.teaching -%}
+{%- assign terms_asc = t.terms | reverse -%}
+
+<section class="section section--first">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">01</span> Courses at a glance</p>
+      <h2 class="sec-title">{{ tu.glance_title }}</h2>
+      <p class="sec-desc">{{ tu.glance_desc }}</p>
+    </div>
+
+    <div class="matrix-scroll" tabindex="0" role="region" aria-label="{{ tu.table_aria }}">
+      <table class="matrix">
+        <thead>
+          <tr>
+            <th scope="col" class="matrix__course-h">{{ tu.course_col }}</th>
+            {%- for term in terms_asc %}
+            <th scope="col" class="mono">{{ term.id }}</th>
+            {%- endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {%- for c in t.courses %}
+          <tr>
+            <th scope="row" class="matrix__course">
+              <span class="matrix__name">{{ c.name }}</span>
+              <span class="matrix__code mono">{{ c.code }}</span>
+            </th>
+            {%- for term in terms_asc %}
+            {%- assign o = c.offered | where: "term", term.id | first %}
+            {%- capture term_label %}{% include loc.html o=term k="label" %}{% endcapture %}
+            <td>
+              {%- if o %}<span class="dot" title="{{ term_label }} · {{ o.sections }}{{ tu.sections }}"><span class="sr-only">{{ term_label }} {{ tu.offered }}, </span>{{ o.sections }}<span class="sr-only">{{ tu.sections }}</span></span>
+              {%- else %}<span class="dot dot--off" aria-hidden="true"></span><span class="sr-only">{{ tu.not_offered }}</span>{% endif -%}
+            </td>
+            {%- endfor %}
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="eyebrow__no">02</span> By semester</p>
+      <h2 class="sec-title">{{ tu.semester_title }}</h2>
+    </div>
+
+    <ol class="terms">
+      {%- for term in t.terms %}
+      <li class="terms__row">
+        <p class="terms__label mono">{{ term.id }}</p>
+        <div class="terms__body">
+          <h3 class="terms__title">{% include loc.html o=term k="label" %}</h3>
+          <ul class="terms__courses">
+            {%- for c in t.courses %}
+            {%- assign o = c.offered | where: "term", term.id | first %}
+            {%- if o %}
+            <li>
+              <span class="terms__name">{{ c.name }}</span>
+              <span class="terms__code mono">{{ c.code }}</span>
+              {%- if o.sections > 1 %}<span class="tag">{{ o.sections }}{{ tu.sections }}</span>{% endif %}
+            </li>
+            {%- endif %}
+            {%- endfor %}
+          </ul>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>

@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{%- include lang.html -%}
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="{{ lp | append: '/' | relative_url }}">AIDEN Lab</a><span aria-hidden="true"> / </span>{{ page.eyebrow | default: page.title }}</p>
+    <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
+    {%- if page.lede %}
+    <p class="page-lede">{{ page.lede }}</p>
+    {%- endif %}
+  </div>
+</header>
+{{ content }}

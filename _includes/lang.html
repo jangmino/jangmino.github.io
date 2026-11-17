@@ -1,0 +1,18 @@
+{%- comment -%}
+  현재 페이지의 언어 관련 변수를 준비한다. 레이아웃과 각 페이지 본문 맨 위에서 한 번씩 부른다.
+    lang     ko | en
+    ui       _data/i18n.yml 에서 고른 화면 문구 묶음
+    lp       링크 앞에 붙는 언어 경로 ("" 또는 "/en")
+    alt_url  같은 페이지의 다른 언어판 주소
+{%- endcomment -%}
+{%- assign lang = page.lang | default: "ko" -%}
+{%- assign ui = site.data.i18n[lang] -%}
+{%- if lang == "en" -%}
+  {%- assign lp = "/en" -%}
+  {%- assign alt_url = page.url | remove_first: "/en" -%}
+  {%- if page.no_alt %}{% assign alt_url = "/" %}{% endif -%}
+{%- else -%}
+  {%- assign lp = "" -%}
+  {%- assign alt_url = page.url | prepend: "/en" -%}
+  {%- if page.no_alt %}{% assign alt_url = "/en/" %}{% endif -%}
+{%- endif -%}

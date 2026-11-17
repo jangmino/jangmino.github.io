@@ -1,0 +1,23 @@
+{%- comment -%}
+  논문 한 건.  사용: {% include pub.html p=item %}
+  영어 페이지: 제목은 원문 그대로 두고, title_en 이 있으면 번역 제목을 아래에 덧붙인다.
+{%- endcomment -%}
+{%- assign p = include.p -%}
+{%- assign authors = p.authors -%}
+{%- if lang == "en" and p.authors_en %}{% assign authors = p.authors_en %}{% endif -%}
+{%- assign authors = authors | replace: "Jangmin Oh", "<b>Jangmin Oh</b>" | replace: "오장민", "<b>오장민</b>" -%}
+<li class="pub">
+  <p class="pub__title"{% if lang == "en" and p.title_en %} lang="ko"{% endif %}>{{ p.title }}</p>
+  {%- if lang == "en" and p.title_en %}
+  <p class="pub__title-en">{{ p.title_en }}</p>
+  {%- endif %}
+  <p class="pub__authors">{{ authors }}</p>
+  <p class="pub__venue"><i>{% include loc.html o=p k="venue" %}</i>{% if p.detail %}, {% include loc.html o=p k="detail" %}{% endif %}{% unless include.hide_year %} · {{ p.year }}{% endunless %}</p>
+  {%- if p.index or p.doi or p.url %}
+  <p class="pub__meta">
+    {%- if p.index %}<span class="badge badge--{{ p.index | downcase }}">{{ p.index }}</span>{% endif %}
+    {%- if p.doi %}<a class="pub__link" href="https://doi.org/{{ p.doi }}" rel="noopener">doi:{{ p.doi }} {% include icon.html name="external" %}</a>{% endif %}
+    {%- if p.url %}<a class="pub__link" href="{{ p.url }}" rel="noopener">{{ ui.link }} {% include icon.html name="external" %}</a>{% endif %}
+  </p>
+  {%- endif %}
+</li>
