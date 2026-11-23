@@ -32,6 +32,12 @@ undergraduate:
     name_en: Gayeon Lee       # 확인 완료
 
 alumni:
+  - name: 이서진
+    name_en: Seojin Lee
+    next: 서울대학교 AI 대학원 석사과정 (2027년 입학 예정)
+    next_en: M.S. student, Graduate School of AI, Seoul National University (entering 2027)
+    kind: 진학
+    kind_en: Grad school
   - name: 박민서
     name_en: Minseo Park      # 논문 표기와 동일
     next: 고려대학교 정보보호대학원 인공지능 연구실 석사과정
