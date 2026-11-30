@@ -131,6 +131,11 @@ news:
   - date: "2026.11"
     tag: 논문
     tag_en: Paper
+    text: 학부연구생 김지연과 오장민 교수의 논문이 SCIE 저널 Applied Sciences에 게재 승인되었습니다. 동시구매 그래프를 활용한 다음 구매 추천을 다룹니다.
+    text_en: A paper by undergraduate researcher Jiyeon Kim and Prof. Jangmin Oh was accepted by the SCIE journal Applied Sciences. It covers next-purchase recommendation using co-purchase graphs.
+  - date: "2026.11"
+    tag: 논문
+    tag_en: Paper
     text: 학부연구생 이가연·김지연의 논문이 한국통신학회 추계종합학술발표회(KICS 2026) 발표 논문으로 채택되었습니다. 그래프·텍스트·이미지를 융합한 다음 상품 추천을 다룹니다.
     text_en: A paper by undergraduate researchers Gayeon Lee and Jiyeon Kim was accepted for presentation at the KICS Fall Conference 2026. It covers next-item recommendation that fuses graph, text, and image views.
   - date: "2026.07"
