@@ -128,11 +128,11 @@ service:
 
 # 홈 화면 "Recent Highlights" (위에서부터 5개가 노출된다)
 news:
-  - date: "2026.11"
+  - date: "2026.12"
     tag: 논문
     tag_en: Paper
-    text: 학부연구생 김지연과 오장민 교수의 논문이 SCIE 저널 Applied Sciences에 게재 승인되었습니다. 동시구매 그래프를 활용한 다음 구매 추천을 다룹니다.
-    text_en: A paper by undergraduate researcher Jiyeon Kim and Prof. Jangmin Oh was accepted by the SCIE journal Applied Sciences. It covers next-purchase recommendation using co-purchase graphs.
+    text: 학부연구생 김지연과 오장민 교수의 논문이 SCIE 저널 Applied Sciences 16(23)에 게재되었습니다. 동시구매 그래프를 활용한 다음 구매 추천을 다룹니다.
+    text_en: A paper by undergraduate researcher Jiyeon Kim and Prof. Jangmin Oh was published in the SCIE journal Applied Sciences, 16(23). It covers next-purchase recommendation using co-purchase graphs.
   - date: "2026.11"
     tag: 논문
     tag_en: Paper
