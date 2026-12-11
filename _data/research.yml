@@ -30,7 +30,7 @@ areas:
     summary_en: We learn patterns in price and trading volume and connect them to prediction and trading decisions.
     body: >-
       거래량 급감, 고변동성 구간 등 시장에서 반복되는 패턴을 지도학습으로 포착하여
-      단기 주가를 예측하고, 이를 신경망 기반 트레이딩 시스템으로 구현·검증합니다.
+      단기 주가를 예측하고 이를 신경망 기반 트레이딩 시스템으로 구현·검증합니다.
     keywords: [Stock Prediction, Trading System, Time Series]
     body_en: >-
       We use supervised learning to capture patterns that recur in the market, such as sharp drops
