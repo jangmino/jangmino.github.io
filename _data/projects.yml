@@ -129,6 +129,11 @@ service:
 # 홈 화면 "Recent Highlights" (위에서부터 5개가 노출된다)
 news:
   - date: "2026.12"
+    tag: 수상
+    tag_en: Award
+    text: 오장민 교수가 정책포럼, 자율기구 등 플랫폼 발전에 기여한 공로로 부총리 겸 과학기술정보통신부장관 표창을 받았습니다.
+    text_en: Prof. Jangmin Oh received a commendation from the Deputy Prime Minister and Minister of Science and ICT for contributions to the advancement of platforms through policy forums and self-regulatory bodies.
+  - date: "2026.12"
     tag: 논문
     tag_en: Paper
     text: 학부연구생 김지연과 오장민 교수의 논문이 SCIE 저널 Applied Sciences 16(23)에 게재되었습니다. 동시구매 그래프를 활용한 다음 구매 추천을 다룹니다.

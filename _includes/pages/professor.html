@@ -82,8 +82,23 @@
         </ol>
       </div>
 
+      {%- if prof.awards and prof.awards.size > 0 %}
+      <div class="profile__block" id="awards">
+        <p class="eyebrow"><span class="eyebrow__no">04</span> Honors</p>
+        <h2 class="profile__h">{{ pf.awards }}</h2>
+        <ol class="timeline">
+          {%- for a in prof.awards %}
+          <li class="timeline__row">
+            <p class="timeline__period mono">{{ a.period }}</p>
+            <p class="timeline__main"><b>{% include loc.html o=a k="title" %}</b>{% if a.desc %}<span>{% include loc.html o=a k="desc" %}</span>{% endif %}</p>
+          </li>
+          {%- endfor %}
+        </ol>
+      </div>
+      {%- endif %}
+
       <div class="profile__block">
-        <p class="eyebrow"><span class="eyebrow__no">04</span> Service</p>
+        <p class="eyebrow"><span class="eyebrow__no">{% if prof.awards and prof.awards.size > 0 %}05{% else %}04{% endif %}</span> Service</p>
         <h2 class="profile__h">{{ pf.service }}</h2>
         <ol class="timeline">
           {%- for s in site.data.projects.service %}

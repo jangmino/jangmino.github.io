@@ -104,6 +104,7 @@ ko:
     photo_alt: 오장민 교수
     experience: 경력
     education: 학력
+    awards: 수상
     service: 대외 활동
     more_projects: 연구 과제 · 산학 협력
     more_pubs: 연구 성과
@@ -213,6 +214,7 @@ en:
     photo_alt: Prof. Jangmin Oh
     experience: Experience
     education: Education
+    awards: Honors and awards
     service: Service
     more_projects: Projects and industry collaboration
     more_pubs: Publications

@@ -56,6 +56,14 @@ education:
     org: 서울대학교 컴퓨터공학과
     org_en: Seoul National University
 
+# 수상 · 표창 (최신순)
+awards:
+  - period: 2026.12
+    title: 부총리 겸 과학기술정보통신부장관 표창
+    title_en: Commendation from the Deputy Prime Minister and Minister of Science and ICT
+    desc: 정책포럼, 자율기구 등 플랫폼 발전에 기여한 공로
+    desc_en: For contributions to the advancement of platforms through policy forums and self-regulatory bodies
+
 career:
   - period: 2020 –
     title: 교수
