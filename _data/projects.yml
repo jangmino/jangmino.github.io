@@ -110,8 +110,7 @@ projects:
 
 # 정책 자문 · 위원회 활동
 service:
-  - period: 2026.02 –
-    ongoing: true
+  - period: 2026.02 – 2026.09
     title: 자문
     title_en: Advisor
     org: 공정거래위원회
